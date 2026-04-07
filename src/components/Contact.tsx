@@ -82,7 +82,7 @@ export default function Contact() {
               </h3>
 
               <a
-                href="https://wa.me/49015147536181"
+                href="https://wa.me/4915568032893"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-4 p-4 bg-gray-800 hover:bg-green-600 rounded-lg transition-colors group"
@@ -91,7 +91,7 @@ export default function Contact() {
                 <div>
                   <div className="font-semibold">WhatsApp</div>
                   <div className="text-sm text-gray-400 group-hover:text-gray-200">
-                    +49 015147536181
+                    +49 15568 032893
                   </div>
                 </div>
               </a>
@@ -102,12 +102,12 @@ export default function Contact() {
                   <div className="font-semibold">
                     {language === 'it' ? 'Telefono' : 'Telefon'}
                   </div>
-                  <div className="text-sm text-gray-400">+49 015147536181</div>
+                  <div className="text-sm text-gray-400">+49 15568 032893</div>
                 </div>
               </div>
 
               <a
-                href="mailto:mgsoundgp@gmail.com"
+                href="mailto:dxbeetz@gmail.com"
                 className="flex items-center gap-4 p-4 bg-gray-800 hover:bg-amber-600 rounded-lg transition-colors group"
               >
                 <Mail className="w-6 h-6 text-amber-600 group-hover:text-white" />
@@ -115,7 +115,7 @@ export default function Contact() {
                   <div className="font-semibold">
                     {language === 'it' ? 'Email' : 'E-Mail'}
                   </div>
-                  <div className="text-sm text-gray-400 group-hover:text-gray-200">mgsoundgp@gmail.com</div>
+                  <div className="text-sm text-gray-400 group-hover:text-gray-200">dxbeetz@gmail.com</div>
                 </div>
               </a>
 

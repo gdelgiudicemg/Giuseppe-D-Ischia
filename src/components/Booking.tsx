@@ -1,18 +1,10 @@
-import { Calendar, CreditCard } from 'lucide-react';
+import { Calendar } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { translations } from '../data/translations';
 
 export default function Booking() {
   const { language } = useLanguage();
   const t = translations.booking;
-
-  const handlePayment = () => {
-    alert(
-      language === 'it'
-        ? 'Il sistema di pagamento sarà integrato a breve. Contattami via WhatsApp per procedere.'
-        : 'Das Zahlungssystem wird bald integriert. Kontaktiere mich über WhatsApp, um fortzufahren.'
-    );
-  };
 
   return (
     <section id="booking" className="py-20 bg-gray-900">
@@ -38,21 +30,6 @@ export default function Booking() {
               frameBorder="0"
             ></iframe>
           </div>
-        </div>
-
-        <div className="text-center">
-          <button
-            onClick={handlePayment}
-            className="inline-flex items-center gap-3 px-8 py-4 bg-amber-600 hover:bg-amber-700 text-white font-bold rounded-full transition-all transform hover:scale-105 shadow-xl"
-          >
-            <CreditCard className="w-5 h-5" />
-            {t.payButton[language]}
-          </button>
-          <p className="mt-4 text-gray-400 text-sm">
-            {language === 'it'
-              ? 'Pagamento sicuro tramite Stripe'
-              : 'Sichere Zahlung über Stripe'}
-          </p>
         </div>
 
         <div className="mt-12 grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">

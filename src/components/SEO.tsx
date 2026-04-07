@@ -58,7 +58,7 @@ export default function SEO() {
         '@type': 'PostalAddress',
         addressCountry: 'DE',
       },
-      telephone: '+4915147536181',
+      telephone: '+4915568032893',
       performer: {
         '@type': 'PerformingGroup',
         name: 'Giuseppe D´Ischia',
